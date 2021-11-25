@@ -84,3 +84,9 @@ function App() {
 
 export default App;
 ```
+
+### Dag 3
+
+Vandaag een korte uitleg gehad over hoe je D3 kan gebruiken met React. Daarna hiermee aan de slag gegaan. Het was best lastig om alles werkend te krijgen en hierbij heb ik hulp gehad van Sam en Angelo. Uiteindelijk is het gelukt door meer gebruik te maken van useState en useEffect.
+
+Morgen wil ik de functies die nu nog in BarChart.js staan in hun eigen file neer te zetten, zodat dit niet allemaal in de BarChart.js hoeft te staan.
