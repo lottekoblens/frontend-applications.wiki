@@ -1,1 +1,19 @@
 ## Research
+
+### useState
+
+```js 
+const [state, setState] = useState(initialState);
+```
+De useState returned een 'stateful' waarde en een functie om deze waarbij bij te werken.
+Tijdens de eerste render wordt de eerste waarde 'state' meegegeven als eerste argument, de initialState. 
+De setState functie wordt dan gebruikt om de state te updaten. De functie accepteert een nieuwe waarde en zet een nieuwe weergave van het specifieke onderdeel dan in de wachtrij neer.
+
+```js
+setState(newState);
+```
+Tijdens volgende re-renders is de eerste waarde die wordt geretourneerd door useState altijd de meest recente status na het toepassen van updates.
+
+
+### Bronnen:
+* React. (z.d.). Hooks API Reference –. Geraadpleegd op 24 november 2021, van https://reactjs.org/docs/hooks-reference.html
