@@ -263,3 +263,7 @@ function App() {
 ```
 
 Ik ben een home pagina en een quiz pagina gaan maken, maar de quiz pagina wordt denk ik een pagina waarop ik een andere datavisualisatie ga maken met de input van de gebruiker. Dus bijvoorbeeld dat de gebruiker een range kan instellen voor het aantal luisteraars en dat dan alleen de nummers die in die range vallen worden weergegeven.
+
+### Dag 5
+
+Vandaag ben ik bezig geweest met het maken van een pie chart. Ik ben hier een behoorlijke tijd mee bezig geweest en het is me helaas nog niet gelukt om hem werkend te krijgen. Ik denk dat het misgaat bij het aanmaken van de svg en g. Maar dit weet ik niet zeker.
