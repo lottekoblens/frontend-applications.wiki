@@ -235,3 +235,29 @@ function BarChart({ data, selection }) {
 
 export default BarChart;
 ```
+
+### Dag 4
+
+Vandaag vanuit huis moeten werken, omdat ik helaas ziek ben. Maar ik heb vandaag onderzoek gedaan naar hoe ik verschillende routes kon gebruiken en dat ben ik gaan toepassen in mijn code. 
+
+```js
+function App() {
+  return (
+    <Router>
+      <div className="App">
+        <Navbar />
+        <div className="content">
+          <Switch>
+            <Route exact path="/">
+              <Home />
+            </Route>
+            <Route path="/quiz">
+              <Quiz />
+            </Route>
+          </Switch>
+        </div>
+      </div>
+    </Router>
+  );
+}
+```
