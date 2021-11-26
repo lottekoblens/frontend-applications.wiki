@@ -261,3 +261,5 @@ function App() {
   );
 }
 ```
+
+Ik ben een home pagina en een quiz pagina gaan maken, maar de quiz pagina wordt denk ik een pagina waarop ik een andere datavisualisatie ga maken met de input van de gebruiker. Dus bijvoorbeeld dat de gebruiker een range kan instellen voor het aantal luisteraars en dat dan alleen de nummers die in die range vallen worden weergegeven.
