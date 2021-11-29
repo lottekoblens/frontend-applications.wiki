@@ -267,3 +267,7 @@ Ik ben een home pagina en een quiz pagina gaan maken, maar de quiz pagina wordt 
 ### Dag 5
 
 Vandaag ben ik bezig geweest met het maken van een pie chart. Ik ben hier een behoorlijke tijd mee bezig geweest en het is me helaas nog niet gelukt om hem werkend te krijgen. Ik denk dat het misgaat bij het aanmaken van de svg en g. Maar dit weet ik niet zeker. Helaas zat ik nog ziek thuis, dus heb het ook niet aan een docent kunnen vragen.
+
+## Week 2
+
+### Dag 1
