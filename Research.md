@@ -14,6 +14,11 @@ setState(newState);
 ```
 Tijdens volgende re-renders is de eerste waarde die wordt geretourneerd door useState altijd de meest recente status na het toepassen van updates.
 
+### useEffect
+
+Door gebruik te maken van useEffect, vertel je React dat je component nog iets moet doen na het renderen. React onthoudt dan de functie en roept het op na het uitvoeren van de DOM-updates. 
+
+UseEffect wordt overigens gerund na elke render. Dit kan dus erg bruikbaar zijn. Als je namelijk iets update en je wilt dat daarna de data opnieuw wordt geladen dan kan je hier een useEffect voor gebruiken. 
 
 ### Bronnen:
 * React. (z.d.). Hooks API Reference –. Geraadpleegd op 24 november 2021, van https://reactjs.org/docs/hooks-reference.html
