@@ -1,5 +1,13 @@
 ## Research
 
+### React
+
+**Wat is React?**
+
+ReactJS is een framework die wordt gebruikt voor het maken van interactieve gebruikersinterfaces. Het wordt gebruikt voor het maken van webapplicaties waarbij content wordt vervangen en waarbij je dus niet van de ene pagina naar de andere pagina wordt genavigeerd. React is open-source en daardoor kan iedereen er dus gebruik van maken.
+
+In React kun je gebruik maken van componenten. Hierdoor controleert React het volgende: is de data die vanuit de back-end wordt gestuurd verandert. Hierop wordt dan weer de pagina aangepast. Hierbij rendert React alleen de noodzakelijke elementen in plaats van alle elementen en daardoor scheelt dit laadtijd en rekenkracht.
+
 ### useState
 
 ```js 
