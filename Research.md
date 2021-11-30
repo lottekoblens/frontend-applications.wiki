@@ -8,6 +8,41 @@ ReactJS is een framework die wordt gebruikt voor het maken van interactieve gebr
 
 In React kun je gebruik maken van componenten. Hierdoor controleert React het volgende: is de data die vanuit de back-end wordt gestuurd verandert. Hierop wordt dan weer de pagina aangepast. Hierbij rendert React alleen de noodzakelijke elementen in plaats van alle elementen en daardoor scheelt dit laadtijd en rekenkracht.
 
+### Componenten
+
+Zoals ik net benoemde kan je in React gebruik maken van componenten. Ik vind het zelf handig om voor de componenten een folder 'components' te maken en hier alle bestanden voor alle componenten in te plaatsen. Belangrijk bij een component is dat je hem moet importen in het bestand waar je hem wilt gebruiken. In onderstaande code zie je dat ik alle componenten, bijvoorbeeld Navbar importeer. Daardoor kan ik ze gebruiken in dit bestand. Vervolgens plaats ik de componenten die ik wil gebruiken in de return van dit bestand. Hierdoor zullen deze componenten ingeladen worden. Op deze manier kan je dan dus de componenten gebruiken.
+
+```js
+import './App.css';
+import { BrowserRouter as Router, Route, Switch } from 'react-router-dom';
+import Home from './components/Home.js'
+import Navbar from './components/Navbar.js'
+import Overview from './components/Overview.js'
+
+function App() {
+  return (
+    <Router>
+      <div className="App">
+        <Navbar />
+        <div className="content">
+          <Switch>
+            <Route exact path="/">
+              <Home />
+            </Route>
+            <Route path="/overview">
+              <Overview />
+            </Route>
+          </Switch>
+        </div>
+      </div>
+    </Router>
+  );
+}
+
+export default App;
+```
+
+
 ### useState
 
 ```js 
