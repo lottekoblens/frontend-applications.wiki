@@ -65,5 +65,6 @@ UseEffect wordt overigens gerund na elke render. Dit kan dus erg bruikbaar zijn.
 
 ### Bronnen:
 * Ambrero Software. (2021, 6 juli). Wat is React en wat zijn de voordelen? Geraadpleegd op 24 november 2021, van https://ambrero.nl/kennis/react
+*
 * React. (z.d.). Hooks API Reference –. Geraadpleegd op 24 november 2021, van https://reactjs.org/docs/hooks-reference.html
-React. (z.d.-b). Using the Effect Hook –. Geraadpleegd op 24 november 2021, van https://reactjs.org/docs/hooks-effect.html
+* React. (z.d.-b). Using the Effect Hook –. Geraadpleegd op 24 november 2021, van https://reactjs.org/docs/hooks-effect.html
