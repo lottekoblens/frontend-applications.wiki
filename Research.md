@@ -29,4 +29,5 @@ Door gebruik te maken van useEffect, vertel je React dat je component nog iets m
 UseEffect wordt overigens gerund na elke render. Dit kan dus erg bruikbaar zijn. Als je namelijk iets update en je wilt dat daarna de data opnieuw wordt geladen dan kan je hier een useEffect voor gebruiken. 
 
 ### Bronnen:
+* Ambrero Software. (2021, 6 juli). Wat is React en wat zijn de voordelen? Geraadpleegd op 24 november 2021, van https://ambrero.nl/kennis/react
 * React. (z.d.). Hooks API Reference –. Geraadpleegd op 24 november 2021, van https://reactjs.org/docs/hooks-reference.html
