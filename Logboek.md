@@ -271,3 +271,79 @@ Vandaag ben ik bezig geweest met het maken van een pie chart. Ik ben hier een be
 ## Week 2
 
 ### Dag 1
+
+Vandaag eindelijk weer vooruitgang geboekt. Heb de pie chart werkend gekregen met de gefilterde data van de range die door de gebruiker wordt gekozen. Het probleem wat ik nu nog heb, is dat de pie chart niet update wanneer er een filter verandert. En de tooltip is nog niet goed. Ik heb op de een of andere manier in mijn tooltip alleen nog maar data van het aantal luisteraars en bijvoorbeeld niet meer de naam van een nummer. Dit moet ik nog oplossen. Voor nu heb ik mij pie chart zo gemaakt:
+
+```js
+import React, { useEffect } from 'react'
+import useD3 from '../providers/useD3'
+import * as d3 from 'd3'
+
+const PieChart = ({ data }) => {
+	const dimensions = {
+		width: 500,
+		height: 500,
+	}
+
+	const ref = useD3(svg => {
+		const width = dimensions.width,
+			height = dimensions.height,
+			radius = Math.min(width, height) / 3
+
+		const g = svg
+			.append('g')
+			.attr('transform', 'translate(' + width / 2 + ',' + height / 2 + ')')
+
+		const color = d3.scaleOrdinal(['#fd788b', '#feb1b7', '#fedcdb', '#febecc', '#fe6694'])
+
+		const pie = d3.pie()
+		const arc = d3.arc().innerRadius(0).outerRadius(radius)
+		const arcs = g.selectAll('arc').data(pie(data.map(d => d.listeners))).enter().append('g')
+		arcs.append('path')
+			.attr('fill', function (i) {
+				return color(i)
+			})
+			.attr('d', arc)
+
+		const onMouseOver = (d, data) => {
+			// d is the data of the mouse
+			const xPosition = d.clientX // clientX and clientY are the position of the mouse
+			const yPosition = d.clientY
+			console.log(d)
+			// set toolTipValue
+			console.log(data)
+			d3.select(d.target).attr('class', 'highlight') // class is set to highlight
+			d3.select('#tooltip').classed('hidden', false) // class hidden is set to false, so the class is not used
+			d3.select('#tooltip')
+				.style('left', xPosition + 'px')
+				.style('top', yPosition + 'px')
+				.text(
+					"nummer: " + data.nameSong + '\n' + 
+					"luisteraars: " + data.data
+				)
+
+		}
+
+		const onMouseOut = (mouse) => {
+			d3.select(mouse.target).attr('class', 'path') // with d.target the rect.bar class will be set to bar
+			d3.select('#tooltip').classed('hidden', true) // the class hidden will be set to true
+		}
+
+		arcs
+			.on('mouseover', onMouseOver)
+			.on('mouseout', onMouseOut)
+	}, [])
+
+	return (
+		<svg
+			ref={ref}
+			style={{
+				height: dimensions.height,
+				width: dimensions.width,
+			}}
+		></svg>
+	)
+}
+
+export default PieChart
+```
