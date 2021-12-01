@@ -360,7 +360,13 @@ Ik heb vandaag hulp gevraagd aan Angelo. Hij heeft me geholpen met het werkend k
 [data]
 ```
 
-Verder werkte de tooltip nog niet voor de pie chart. Dat kwam omdat ik 
+Verder werkte de tooltip nog niet voor de pie chart. Dat kwam omdat ik dit deed:
+
+```js
+const arcs = g.selectAll('arc').data(pie(data.map(d => d.listeners))).enter().append('g')
+```
+
+Ik deed .data(pie(data.map), maar dit was niet de juiste manier. Ik moest de pie een value meegeven en de data. Dat kan je hieronder zien. Toen ik dit had aangepast kun ik weer bij de data die ik nodig had voor de tooltip.
 
 ```js
 const arcs = g.selectAll('arc').data(pie.value(d => d.listeners)(data)).enter().append('g')
