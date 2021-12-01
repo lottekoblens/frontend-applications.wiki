@@ -354,4 +354,14 @@ Vandaag een wat minder productieve dag gehad vanwege privé omstandigheden. Heb 
 
 ### Dag 3
 
-Ik heb vandaag hulp gevraagd aan Angelo. Hij heeft me geholpen met het werkend krijgen van mijn pie chart. M'n pie chart wilde niet updaten en ik kon er zelf niet achterkomen waarom niet, maar het was heel eenvoudig op te lossen.
+Ik heb vandaag hulp gevraagd aan Angelo. Hij heeft me geholpen met het werkend krijgen van mijn pie chart. M'n pie chart wilde niet updaten en ik kon er zelf niet achterkomen waarom niet, maar het was heel eenvoudig op te lossen. Ik moest data meegegeven in de const ref. Zodat als mijn data update, de pie chart ook gaat updaten.
+
+```js
+[data]
+```
+
+Verder werkte de tooltip nog niet voor de pie chart. Dat kwam omdat ik 
+
+```js
+const arcs = g.selectAll('arc').data(pie.value(d => d.listeners)(data)).enter().append('g')
+```
