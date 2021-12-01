@@ -347,3 +347,11 @@ const PieChart = ({ data }) => {
 
 export default PieChart
 ```
+
+### Dag 2
+
+Vandaag een wat minder productieve dag gehad vanwege privé omstandigheden. Heb alsnog geprobeerd om mijn pie chart werkend te krijgen, maar is me niet gelukt. Ik heb verder wel mijn research uitgebreid, maar kon mij niet goed concentreren. Daarom wil ik morgen op school om hulp gaan vragen, zodat ik hopelijk morgen wel mijn pie chart werkend kan krijgen.
+
+### Dag 3
+
+Ik heb vandaag hulp gevraagd aan Angelo. Hij heeft me geholpen met het werkend krijgen van mijn pie chart. M'n pie chart wilde niet updaten en ik kon er zelf niet achterkomen waarom niet, maar het was heel eenvoudig op te lossen.
