@@ -272,3 +272,12 @@ export default App;
 ```
 
 Ik maak voor beide pagina's een route aan en zet deze in een switch, zodat het juiste component bij het juiste path kan worden gezet. Ik heb hierbij ook een Navbar toegevoegd, zodat er een navigatie menu op de pagina komt, waardoor de gebruiker naar de verschillende pagina's kan navigeren. 
+
+### Pie chart
+
+De tweede visualisatie die ik ging maken, was een pie chart. Om dit werkend te krijgen, vond ik wel een uitdaging. Ik wilde namelijk dat de pie chart gemaakt werd op basis van een range die door de gebruiker werd ingesteld. Maar het lukte me maar niet om de data die ik kreeg na het instellen van de range ook in de pie chart te krijgen. De data die werd ingesteld door de gebruiker stopte ik een variabele filtered. Uiteindelijk bleek het dat ik het met het volgende kon oplossen:
+
+```js
+{filtered && <PieChart data={filtered} />}
+```
+Hiermee zeg ik dat de data van filtered moet worden meegegeven aan het component PieChart wanneer de variabele filtered bestaat. 
