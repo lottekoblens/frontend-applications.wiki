@@ -65,7 +65,7 @@ UseEffect wordt overigens gerund na elke render. Dit kan dus erg bruikbaar zijn.
 
 ### Reduce
 
-
+De methode reduce() wordt gebruikt voor berekeningen. De methode voert een callback-functie uit op elk element van de array die wordt geleverd. Hiermee wordt de geretourneerde waarde van de berekening van het vorige element doorgegeven. Het resultaat van de reduce is uiteindelijk een enkele waarde, het totaal.
 
 ### Bronnen:
 * Ambrero Software. (2021, 6 juli). Wat is React en wat zijn de voordelen? Geraadpleegd op 24 november 2021, van https://ambrero.nl/kennis/react
