@@ -371,3 +371,7 @@ Ik deed .data(pie(data.map), maar dit was niet de juiste manier. Ik moest de pie
 ```js
 const arcs = g.selectAll('arc').data(pie.value(d => d.listeners)(data)).enter().append('g')
 ```
+
+### Dag 4
+
+Vandaag de puntjes op de i gezet en alles helemaal compleet gemaakt, zodat ik mijn werk compleet kan inleveren.
