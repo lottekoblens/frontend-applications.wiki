@@ -236,3 +236,39 @@ Zoals hierboven te zien is maakt ik gebruik van selection. Deze selection geef i
 ```js
 <label><input type="radio" name="filter" value="duration" id="filter" checked={selection === 'duration'} onChange={onRadioButtonChange} />Duur van de nummers</label>
 ```
+
+### Routes
+
+Ik wilde twee visualisaties maken die beide op een eigen pagina stonden. Daarom ben ik Routes gaan toevoegen aan mijn project. Hierdoor is mijn App.js als volgt opgebouwd:
+
+```js
+import './App.css';
+import { BrowserRouter as Router, Route, Switch } from 'react-router-dom';
+import Home from './components/Home.js'
+import Navbar from './components/Navbar.js'
+import Overview from './components/Overview.js'
+
+function App() {
+  return (
+    <Router> {/* use router so that different pages can be used */}
+      <div className="App">
+        <Navbar /> {/* use component Navbar*/}
+        <div className="content">
+          <Switch> {/* switch to other component based on path */}
+            <Route exact path="/">
+              <Home />
+            </Route>
+            <Route path="/overview">
+              <Overview />
+            </Route>
+          </Switch>
+        </div>
+      </div>
+    </Router>
+  );
+}
+
+export default App;
+```
+
+Ik maak voor beide pagina's een route aan en zet deze in een switch, zodat het juiste component bij het juiste path kan worden gezet. Ik heb hierbij ook een Navbar toegevoegd, zodat er een navigatie menu op de pagina komt, waardoor de gebruiker naar de verschillende pagina's kan navigeren. 
